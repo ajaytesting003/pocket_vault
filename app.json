@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Pocket Ledger",
+    "slug": "pocket-ledger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic"
+  }
+}
